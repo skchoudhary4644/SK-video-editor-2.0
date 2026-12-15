@@ -1,0 +1,6 @@
+{
+  "name": "SK Video Editor Pro",
+  "description": "Professional multi-layer Android video editor with Media3 Transformer rendering, chroma key, keyframes, Hindi & English captions, audio mixing, and 4K export by SK EDUCATION.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
